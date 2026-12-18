@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cvrf:cvrfdoc xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:cvrf-common="http://docs.oasis-open.org/csaf/ns/csaf-cvrf/v1.2/common" xmlns:cvrf="http://docs.oasis-open.org/csaf/ns/csaf-cvrf/v1.2/cvrf">
+    <cvrf:DocumentTitle>FGFM Authentication Weakening via CLI Configuration</cvrf:DocumentTitle>
+    <cvrf:DocumentType>Fortinet PSIRT Advisories</cvrf:DocumentType>
+    <cvrf:DocumentPublisher Type="Vendor">
+        <cvrf:ContactDetails>
+            Fortinet PSIRT Contact:
+            Website: https://fortiguard.fortinet.com/faq/psirt-contact
+        </cvrf:ContactDetails>
+     </cvrf:DocumentPublisher>
+    <cvrf:DocumentTracking>
+        <cvrf:Identification>
+            <cvrf:ID>FG-IR-26-160</cvrf:ID>
+        </cvrf:Identification>
+        <cvrf:Status>Final</cvrf:Status>
+        <cvrf:Version>1</cvrf:Version>
+        <cvrf:RevisionHistory>
+            <cvrf:Revision>
+                <cvrf:Number>1</cvrf:Number>
+                <cvrf:Date>2026-08-12T00:00:00</cvrf:Date>
+                <cvrf:Description>Current version</cvrf:Description>
+        </cvrf:Revision>
+       </cvrf:RevisionHistory>
+        <cvrf:InitialReleaseDate>2026-08-12T00:00:00</cvrf:InitialReleaseDate>
+        <cvrf:CurrentReleaseDate>2026-08-12T00:00:00</cvrf:CurrentReleaseDate>
+    </cvrf:DocumentTracking>
+    <cvrf:DocumentNotes>
+        <cvrf:Note Title="Summary" Type="Summary" Ordinal="1">
+            An Authentication Bypass Using an Alternate Path or Channel [CWE-288] vulnerability in FortiManager and FortiManager Cloud may allow a remote unauthenticated attacker to impersonate any FortiGate managed by the FortiManager with a specific CLI option set via crafted FGFM requests if the attacker has a valid certificate.
+        </cvrf:Note>
+        <cvrf:Note Title="Description" Type="General" Ordinal="2">
+            None
+        </cvrf:Note>
+        <cvrf:Note Title="Impact" Type="General" Ordinal="3">
+            Improper access control
+        </cvrf:Note>
+        <cvrf:Note Title="Solutions" Type="General" Ordinal="4">
+            None
+        </cvrf:Note>
+    </cvrf:DocumentNotes>
+    <ProductTree>
+        <Branch Name="Fortinet" Type="Vendor">
+            <Branch Name="FortiManager" Type="Product Name">
+                <Branch Name="FortiManager 7.6" Type="Product Version">
+                    <FullProductName ProductID="FortiManager-FortiManager 7.6">FortiManager FortiManager 7.6</FullProductName>
+                </Branch>
+                <Branch Name="FortiManager 7.4" Type="Product Version">
+                    <FullProductName ProductID="FortiManager-FortiManager 7.4">FortiManager FortiManager 7.4</FullProductName>
+                </Branch>
+                <Branch Name="FortiManager 7.2" Type="Product Version">
+                    <FullProductName ProductID="FortiManager-FortiManager 7.2">FortiManager FortiManager 7.2</FullProductName>
+                </Branch>
+            </Branch>
+            <Branch Name="FortiManager Cloud" Type="Product Name">
+                <Branch Name="FortiManager Cloud 7.6" Type="Product Version">
+                    <FullProductName ProductID="FortiManager Cloud-FortiManager Cloud 7.6">FortiManager Cloud FortiManager Cloud 7.6</FullProductName>
+                </Branch>
+                <Branch Name="FortiManager Cloud 7.4" Type="Product Version">
+                    <FullProductName ProductID="FortiManager Cloud-FortiManager Cloud 7.4">FortiManager Cloud FortiManager Cloud 7.4</FullProductName>
+                </Branch>
+                <Branch Name="FortiManager Cloud 7.2" Type="Product Version">
+                    <FullProductName ProductID="FortiManager Cloud-FortiManager Cloud 7.2">FortiManager Cloud FortiManager Cloud 7.2</FullProductName>
+                </Branch>
+            </Branch>
+        </Branch>
+    </ProductTree>
+    <Vulnerability Ordinal="1">
+        <Title>FGFM Authentication Weakening via CLI Configuration</Title>
+        <cvrf:CVE>CVE-2026-70468</cvrf:CVE>
+        <ProductStatuses>
+            <Status Type="Known Affected">
+                <ProductID>FortiManager-FortiManager 7.6</ProductID>
+                <ProductID>FortiManager-FortiManager 7.4</ProductID>
+                <ProductID>FortiManager-FortiManager 7.2</ProductID>
+                <ProductID>FortiManager Cloud-FortiManager Cloud 7.6</ProductID>
+                <ProductID>FortiManager Cloud-FortiManager Cloud 7.4</ProductID>
+                <ProductID>FortiManager Cloud-FortiManager Cloud 7.2</ProductID>
+            </Status>
+        </ProductStatuses>
+        <CVSSScoreSets>
+            <ScoreSetV3>
+                <BaseScoreV3>7.3</BaseScoreV3>
+                <VectorV3>CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C</VectorV3>
+            </ScoreSetV3>
+        </CVSSScoreSets>
+        <References Type="Self">
+            <Reference>
+                <URL>https://fortiguard.fortinet.com/psirt/FG-IR-26-160</URL>
+                <Description>FGFM Authentication Weakening via CLI Configuration</Description>
+            </Reference>Reference>
+        </References>
+    </Vulnerability>
+</cvrf:cvrfdoc>

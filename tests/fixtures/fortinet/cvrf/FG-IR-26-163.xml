@@ -1,0 +1,397 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cvrf:cvrfdoc xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:cvrf-common="http://docs.oasis-open.org/csaf/ns/csaf-cvrf/v1.2/common" xmlns:cvrf="http://docs.oasis-open.org/csaf/ns/csaf-cvrf/v1.2/cvrf">
+    <cvrf:DocumentTitle>HTTP/2 Bomb CVE-2026-49975</cvrf:DocumentTitle>
+    <cvrf:DocumentType>Fortinet PSIRT Advisories</cvrf:DocumentType>
+    <cvrf:DocumentPublisher Type="Vendor">
+        <cvrf:ContactDetails>
+            Fortinet PSIRT Contact:
+            Website: https://fortiguard.fortinet.com/faq/psirt-contact
+        </cvrf:ContactDetails>
+     </cvrf:DocumentPublisher>
+    <cvrf:DocumentTracking>
+        <cvrf:Identification>
+            <cvrf:ID>FG-IR-26-163</cvrf:ID>
+        </cvrf:Identification>
+        <cvrf:Status>Final</cvrf:Status>
+        <cvrf:Version>1</cvrf:Version>
+        <cvrf:RevisionHistory>
+            <cvrf:Revision>
+                <cvrf:Number>1</cvrf:Number>
+                <cvrf:Date>2026-08-12T00:00:00</cvrf:Date>
+                <cvrf:Description>Current version</cvrf:Description>
+        </cvrf:Revision>
+       </cvrf:RevisionHistory>
+        <cvrf:InitialReleaseDate>2026-08-12T00:00:00</cvrf:InitialReleaseDate>
+        <cvrf:CurrentReleaseDate>2026-08-19T00:00:00</cvrf:CurrentReleaseDate>
+    </cvrf:DocumentTracking>
+    <cvrf:DocumentNotes>
+        <cvrf:Note Title="Summary" Type="Summary" Ordinal="1">
+            CVE-2026-49975Memory Allocation with Excessive Size Value vulnerability in Apache HTTP Server&#39;s mod_http leads to denial of service via malicious HTTP requests. This issue affects Apache HTTP Server: from 2.4.17 through 2.4.67.
+        </cvrf:Note>
+        <cvrf:Note Title="Description" Type="General" Ordinal="2">
+            None
+        </cvrf:Note>
+        <cvrf:Note Title="Impact" Type="General" Ordinal="3">
+            Denial of service
+        </cvrf:Note>
+        <cvrf:Note Title="Solutions" Type="General" Ordinal="4">
+            None
+        </cvrf:Note>
+    </cvrf:DocumentNotes>
+    <cvrf:DocumentReferences>
+        <cvrf:Reference>
+            <cvrf:URL>https://fortiguard.fortinet.com/psirt/FG-IR-26-163</cvrf:URL>
+            <cvrf:Description>HTTP/2 Bomb CVE-2026-49975</cvrf:Description>
+        </cvrf:Reference>
+        <cvrf:Reference>
+            <cvrf:URL>https://www.cve.org/CVERecord?id=CVE-2026-49975</cvrf:URL>
+            <cvrf:Description>https://www.cve.org/CVERecord?id=CVE-2026-49975</cvrf:Description>
+        </cvrf:Reference>
+    </cvrf:DocumentReferences>
+    <ProductTree>
+        <Branch Name="Fortinet" Type="Vendor">
+            <Branch Name="FortiPAM" Type="Product Name">
+                <Branch Name="1.9.1" Type="Product Version">
+                    <FullProductName ProductID="FortiPAM-1.9.1">FortiPAM 1.9.1</FullProductName>
+                </Branch>
+                <Branch Name="1.9.0" Type="Product Version">
+                    <FullProductName ProductID="FortiPAM-1.9.0">FortiPAM 1.9.0</FullProductName>
+                </Branch>
+                <Branch Name="1.8.4" Type="Product Version">
+                    <FullProductName ProductID="FortiPAM-1.8.4">FortiPAM 1.8.4</FullProductName>
+                </Branch>
+                <Branch Name="1.8.3" Type="Product Version">
+                    <FullProductName ProductID="FortiPAM-1.8.3">FortiPAM 1.8.3</FullProductName>
+                </Branch>
+                <Branch Name="1.8.2" Type="Product Version">
+                    <FullProductName ProductID="FortiPAM-1.8.2">FortiPAM 1.8.2</FullProductName>
+                </Branch>
+                <Branch Name="1.8.1" Type="Product Version">
+                    <FullProductName ProductID="FortiPAM-1.8.1">FortiPAM 1.8.1</FullProductName>
+                </Branch>
+                <Branch Name="1.8.0" Type="Product Version">
+                    <FullProductName ProductID="FortiPAM-1.8.0">FortiPAM 1.8.0</FullProductName>
+                </Branch>
+                <Branch Name="1.7.2" Type="Product Version">
+                    <FullProductName ProductID="FortiPAM-1.7.2">FortiPAM 1.7.2</FullProductName>
+                </Branch>
+                <Branch Name="1.7.1" Type="Product Version">
+                    <FullProductName ProductID="FortiPAM-1.7.1">FortiPAM 1.7.1</FullProductName>
+                </Branch>
+                <Branch Name="1.7.0" Type="Product Version">
+                    <FullProductName ProductID="FortiPAM-1.7.0">FortiPAM 1.7.0</FullProductName>
+                </Branch>
+                <Branch Name="1.6.2" Type="Product Version">
+                    <FullProductName ProductID="FortiPAM-1.6.2">FortiPAM 1.6.2</FullProductName>
+                </Branch>
+                <Branch Name="1.6.1" Type="Product Version">
+                    <FullProductName ProductID="FortiPAM-1.6.1">FortiPAM 1.6.1</FullProductName>
+                </Branch>
+                <Branch Name="1.6.0" Type="Product Version">
+                    <FullProductName ProductID="FortiPAM-1.6.0">FortiPAM 1.6.0</FullProductName>
+                </Branch>
+                <Branch Name="1.5.1" Type="Product Version">
+                    <FullProductName ProductID="FortiPAM-1.5.1">FortiPAM 1.5.1</FullProductName>
+                </Branch>
+                <Branch Name="1.5.0" Type="Product Version">
+                    <FullProductName ProductID="FortiPAM-1.5.0">FortiPAM 1.5.0</FullProductName>
+                </Branch>
+                <Branch Name="1.4.3" Type="Product Version">
+                    <FullProductName ProductID="FortiPAM-1.4.3">FortiPAM 1.4.3</FullProductName>
+                </Branch>
+                <Branch Name="1.4.2" Type="Product Version">
+                    <FullProductName ProductID="FortiPAM-1.4.2">FortiPAM 1.4.2</FullProductName>
+                </Branch>
+                <Branch Name="1.4.1" Type="Product Version">
+                    <FullProductName ProductID="FortiPAM-1.4.1">FortiPAM 1.4.1</FullProductName>
+                </Branch>
+                <Branch Name="1.4.0" Type="Product Version">
+                    <FullProductName ProductID="FortiPAM-1.4.0">FortiPAM 1.4.0</FullProductName>
+                </Branch>
+                <Branch Name="1.3.1" Type="Product Version">
+                    <FullProductName ProductID="FortiPAM-1.3.1">FortiPAM 1.3.1</FullProductName>
+                </Branch>
+                <Branch Name="1.3.0" Type="Product Version">
+                    <FullProductName ProductID="FortiPAM-1.3.0">FortiPAM 1.3.0</FullProductName>
+                </Branch>
+                <Branch Name="1.2.0" Type="Product Version">
+                    <FullProductName ProductID="FortiPAM-1.2.0">FortiPAM 1.2.0</FullProductName>
+                </Branch>
+                <Branch Name="1.1.2" Type="Product Version">
+                    <FullProductName ProductID="FortiPAM-1.1.2">FortiPAM 1.1.2</FullProductName>
+                </Branch>
+                <Branch Name="1.1.1" Type="Product Version">
+                    <FullProductName ProductID="FortiPAM-1.1.1">FortiPAM 1.1.1</FullProductName>
+                </Branch>
+                <Branch Name="1.1.0" Type="Product Version">
+                    <FullProductName ProductID="FortiPAM-1.1.0">FortiPAM 1.1.0</FullProductName>
+                </Branch>
+                <Branch Name="1.0.3" Type="Product Version">
+                    <FullProductName ProductID="FortiPAM-1.0.3">FortiPAM 1.0.3</FullProductName>
+                </Branch>
+                <Branch Name="1.0.2" Type="Product Version">
+                    <FullProductName ProductID="FortiPAM-1.0.2">FortiPAM 1.0.2</FullProductName>
+                </Branch>
+                <Branch Name="1.0.1" Type="Product Version">
+                    <FullProductName ProductID="FortiPAM-1.0.1">FortiPAM 1.0.1</FullProductName>
+                </Branch>
+                <Branch Name="1.0.0" Type="Product Version">
+                    <FullProductName ProductID="FortiPAM-1.0.0">FortiPAM 1.0.0</FullProductName>
+                </Branch>
+            </Branch>
+            <Branch Name="FortiProxy" Type="Product Name">
+                <Branch Name="7.6.6" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.6.6">FortiProxy 7.6.6</FullProductName>
+                </Branch>
+                <Branch Name="7.6.5" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.6.5">FortiProxy 7.6.5</FullProductName>
+                </Branch>
+                <Branch Name="7.6.4" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.6.4">FortiProxy 7.6.4</FullProductName>
+                </Branch>
+                <Branch Name="7.6.3" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.6.3">FortiProxy 7.6.3</FullProductName>
+                </Branch>
+                <Branch Name="7.6.2" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.6.2">FortiProxy 7.6.2</FullProductName>
+                </Branch>
+                <Branch Name="7.6.1" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.6.1">FortiProxy 7.6.1</FullProductName>
+                </Branch>
+                <Branch Name="7.6.0" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.6.0">FortiProxy 7.6.0</FullProductName>
+                </Branch>
+                <Branch Name="7.4.14" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.4.14">FortiProxy 7.4.14</FullProductName>
+                </Branch>
+                <Branch Name="7.4.13" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.4.13">FortiProxy 7.4.13</FullProductName>
+                </Branch>
+                <Branch Name="7.4.12" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.4.12">FortiProxy 7.4.12</FullProductName>
+                </Branch>
+                <Branch Name="7.4.11" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.4.11">FortiProxy 7.4.11</FullProductName>
+                </Branch>
+                <Branch Name="7.4.10" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.4.10">FortiProxy 7.4.10</FullProductName>
+                </Branch>
+                <Branch Name="7.4.9" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.4.9">FortiProxy 7.4.9</FullProductName>
+                </Branch>
+                <Branch Name="7.4.8" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.4.8">FortiProxy 7.4.8</FullProductName>
+                </Branch>
+                <Branch Name="7.4.7" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.4.7">FortiProxy 7.4.7</FullProductName>
+                </Branch>
+                <Branch Name="7.4.6" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.4.6">FortiProxy 7.4.6</FullProductName>
+                </Branch>
+                <Branch Name="7.4.5" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.4.5">FortiProxy 7.4.5</FullProductName>
+                </Branch>
+                <Branch Name="7.4.4" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.4.4">FortiProxy 7.4.4</FullProductName>
+                </Branch>
+                <Branch Name="7.4.3" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.4.3">FortiProxy 7.4.3</FullProductName>
+                </Branch>
+                <Branch Name="7.4.2" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.4.2">FortiProxy 7.4.2</FullProductName>
+                </Branch>
+                <Branch Name="7.4.1" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.4.1">FortiProxy 7.4.1</FullProductName>
+                </Branch>
+                <Branch Name="7.4.0" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.4.0">FortiProxy 7.4.0</FullProductName>
+                </Branch>
+                <Branch Name="7.2.16" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.2.16">FortiProxy 7.2.16</FullProductName>
+                </Branch>
+                <Branch Name="7.2.15" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.2.15">FortiProxy 7.2.15</FullProductName>
+                </Branch>
+                <Branch Name="7.2.14" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.2.14">FortiProxy 7.2.14</FullProductName>
+                </Branch>
+                <Branch Name="7.2.13" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.2.13">FortiProxy 7.2.13</FullProductName>
+                </Branch>
+                <Branch Name="7.2.12" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.2.12">FortiProxy 7.2.12</FullProductName>
+                </Branch>
+                <Branch Name="7.2.11" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.2.11">FortiProxy 7.2.11</FullProductName>
+                </Branch>
+                <Branch Name="7.2.10" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.2.10">FortiProxy 7.2.10</FullProductName>
+                </Branch>
+                <Branch Name="7.2.9" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.2.9">FortiProxy 7.2.9</FullProductName>
+                </Branch>
+                <Branch Name="7.2.8" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.2.8">FortiProxy 7.2.8</FullProductName>
+                </Branch>
+                <Branch Name="7.2.7" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.2.7">FortiProxy 7.2.7</FullProductName>
+                </Branch>
+                <Branch Name="7.2.6" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.2.6">FortiProxy 7.2.6</FullProductName>
+                </Branch>
+                <Branch Name="7.2.5" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.2.5">FortiProxy 7.2.5</FullProductName>
+                </Branch>
+                <Branch Name="7.2.4" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.2.4">FortiProxy 7.2.4</FullProductName>
+                </Branch>
+                <Branch Name="7.2.3" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.2.3">FortiProxy 7.2.3</FullProductName>
+                </Branch>
+                <Branch Name="7.2.2" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.2.2">FortiProxy 7.2.2</FullProductName>
+                </Branch>
+                <Branch Name="7.2.1" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.2.1">FortiProxy 7.2.1</FullProductName>
+                </Branch>
+                <Branch Name="7.2.0" Type="Product Version">
+                    <FullProductName ProductID="FortiProxy-7.2.0">FortiProxy 7.2.0</FullProductName>
+                </Branch>
+            </Branch>
+            <Branch Name="FortiSwitchManager" Type="Product Name">
+                <Branch Name="7.2.9" Type="Product Version">
+                    <FullProductName ProductID="FortiSwitchManager-7.2.9">FortiSwitchManager 7.2.9</FullProductName>
+                </Branch>
+                <Branch Name="7.2.8" Type="Product Version">
+                    <FullProductName ProductID="FortiSwitchManager-7.2.8">FortiSwitchManager 7.2.8</FullProductName>
+                </Branch>
+                <Branch Name="7.2.7" Type="Product Version">
+                    <FullProductName ProductID="FortiSwitchManager-7.2.7">FortiSwitchManager 7.2.7</FullProductName>
+                </Branch>
+                <Branch Name="7.2.6" Type="Product Version">
+                    <FullProductName ProductID="FortiSwitchManager-7.2.6">FortiSwitchManager 7.2.6</FullProductName>
+                </Branch>
+                <Branch Name="7.2.5" Type="Product Version">
+                    <FullProductName ProductID="FortiSwitchManager-7.2.5">FortiSwitchManager 7.2.5</FullProductName>
+                </Branch>
+                <Branch Name="7.2.4" Type="Product Version">
+                    <FullProductName ProductID="FortiSwitchManager-7.2.4">FortiSwitchManager 7.2.4</FullProductName>
+                </Branch>
+                <Branch Name="7.2.3" Type="Product Version">
+                    <FullProductName ProductID="FortiSwitchManager-7.2.3">FortiSwitchManager 7.2.3</FullProductName>
+                </Branch>
+                <Branch Name="7.2.2" Type="Product Version">
+                    <FullProductName ProductID="FortiSwitchManager-7.2.2">FortiSwitchManager 7.2.2</FullProductName>
+                </Branch>
+                <Branch Name="7.2.1" Type="Product Version">
+                    <FullProductName ProductID="FortiSwitchManager-7.2.1">FortiSwitchManager 7.2.1</FullProductName>
+                </Branch>
+                <Branch Name="7.2.0" Type="Product Version">
+                    <FullProductName ProductID="FortiSwitchManager-7.2.0">FortiSwitchManager 7.2.0</FullProductName>
+                </Branch>
+            </Branch>
+        </Branch>
+    </ProductTree>
+    <Vulnerability Ordinal="1">
+        <Title>HTTP/2 Bomb CVE-2026-49975</Title>
+        <cvrf:CVE>CVE-2026-49975</cvrf:CVE>
+        <ProductStatuses>
+            <Status Type="Known Affected">
+                <ProductID>FortiPAM-1.9.1</ProductID>
+                <ProductID>FortiPAM-1.9.0</ProductID>
+                <ProductID>FortiPAM-1.8.4</ProductID>
+                <ProductID>FortiPAM-1.8.3</ProductID>
+                <ProductID>FortiPAM-1.8.2</ProductID>
+                <ProductID>FortiPAM-1.8.1</ProductID>
+                <ProductID>FortiPAM-1.8.0</ProductID>
+                <ProductID>FortiPAM-1.7.2</ProductID>
+                <ProductID>FortiPAM-1.7.1</ProductID>
+                <ProductID>FortiPAM-1.7.0</ProductID>
+                <ProductID>FortiPAM-1.6.2</ProductID>
+                <ProductID>FortiPAM-1.6.1</ProductID>
+                <ProductID>FortiPAM-1.6.0</ProductID>
+                <ProductID>FortiPAM-1.5.1</ProductID>
+                <ProductID>FortiPAM-1.5.0</ProductID>
+                <ProductID>FortiPAM-1.4.3</ProductID>
+                <ProductID>FortiPAM-1.4.2</ProductID>
+                <ProductID>FortiPAM-1.4.1</ProductID>
+                <ProductID>FortiPAM-1.4.0</ProductID>
+                <ProductID>FortiPAM-1.3.1</ProductID>
+                <ProductID>FortiPAM-1.3.0</ProductID>
+                <ProductID>FortiPAM-1.2.0</ProductID>
+                <ProductID>FortiPAM-1.1.2</ProductID>
+                <ProductID>FortiPAM-1.1.1</ProductID>
+                <ProductID>FortiPAM-1.1.0</ProductID>
+                <ProductID>FortiPAM-1.0.3</ProductID>
+                <ProductID>FortiPAM-1.0.2</ProductID>
+                <ProductID>FortiPAM-1.0.1</ProductID>
+                <ProductID>FortiPAM-1.0.0</ProductID>
+                <ProductID>FortiProxy-7.6.6</ProductID>
+                <ProductID>FortiProxy-7.6.5</ProductID>
+                <ProductID>FortiProxy-7.6.4</ProductID>
+                <ProductID>FortiProxy-7.6.3</ProductID>
+                <ProductID>FortiProxy-7.6.2</ProductID>
+                <ProductID>FortiProxy-7.6.1</ProductID>
+                <ProductID>FortiProxy-7.6.0</ProductID>
+                <ProductID>FortiProxy-7.4.14</ProductID>
+                <ProductID>FortiProxy-7.4.13</ProductID>
+                <ProductID>FortiProxy-7.4.12</ProductID>
+                <ProductID>FortiProxy-7.4.11</ProductID>
+                <ProductID>FortiProxy-7.4.10</ProductID>
+                <ProductID>FortiProxy-7.4.9</ProductID>
+                <ProductID>FortiProxy-7.4.8</ProductID>
+                <ProductID>FortiProxy-7.4.7</ProductID>
+                <ProductID>FortiProxy-7.4.6</ProductID>
+                <ProductID>FortiProxy-7.4.5</ProductID>
+                <ProductID>FortiProxy-7.4.4</ProductID>
+                <ProductID>FortiProxy-7.4.3</ProductID>
+                <ProductID>FortiProxy-7.4.2</ProductID>
+                <ProductID>FortiProxy-7.4.1</ProductID>
+                <ProductID>FortiProxy-7.4.0</ProductID>
+                <ProductID>FortiProxy-7.2.16</ProductID>
+                <ProductID>FortiProxy-7.2.15</ProductID>
+                <ProductID>FortiProxy-7.2.14</ProductID>
+                <ProductID>FortiProxy-7.2.13</ProductID>
+                <ProductID>FortiProxy-7.2.12</ProductID>
+                <ProductID>FortiProxy-7.2.11</ProductID>
+                <ProductID>FortiProxy-7.2.10</ProductID>
+                <ProductID>FortiProxy-7.2.9</ProductID>
+                <ProductID>FortiProxy-7.2.8</ProductID>
+                <ProductID>FortiProxy-7.2.7</ProductID>
+                <ProductID>FortiProxy-7.2.6</ProductID>
+                <ProductID>FortiProxy-7.2.5</ProductID>
+                <ProductID>FortiProxy-7.2.4</ProductID>
+                <ProductID>FortiProxy-7.2.3</ProductID>
+                <ProductID>FortiProxy-7.2.2</ProductID>
+                <ProductID>FortiProxy-7.2.1</ProductID>
+                <ProductID>FortiProxy-7.2.0</ProductID>
+                <ProductID>FortiSwitchManager-7.2.9</ProductID>
+                <ProductID>FortiSwitchManager-7.2.8</ProductID>
+                <ProductID>FortiSwitchManager-7.2.7</ProductID>
+                <ProductID>FortiSwitchManager-7.2.6</ProductID>
+                <ProductID>FortiSwitchManager-7.2.5</ProductID>
+                <ProductID>FortiSwitchManager-7.2.4</ProductID>
+                <ProductID>FortiSwitchManager-7.2.3</ProductID>
+                <ProductID>FortiSwitchManager-7.2.2</ProductID>
+                <ProductID>FortiSwitchManager-7.2.1</ProductID>
+                <ProductID>FortiSwitchManager-7.2.0</ProductID>
+            </Status>
+        </ProductStatuses>
+        <CVSSScoreSets>
+            <ScoreSetV3>
+                <BaseScoreV3>5.8</BaseScoreV3>
+                <VectorV3>CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:L/E:F/RL:O/RC:C</VectorV3>
+            </ScoreSetV3>
+        </CVSSScoreSets>
+        <References Type="Self">
+            <Reference>
+                <URL>https://fortiguard.fortinet.com/psirt/FG-IR-26-163</URL>
+                <Description>HTTP/2 Bomb CVE-2026-49975</Description>
+            </Reference>Reference>
+            <Reference>
+                <URL>https://www.cve.org/CVERecord?id=CVE-2026-49975</URL>
+                <Description>https://www.cve.org/CVERecord?id=CVE-2026-49975</Description>
+            </Reference>
+        </References>
+    </Vulnerability>
+</cvrf:cvrfdoc>

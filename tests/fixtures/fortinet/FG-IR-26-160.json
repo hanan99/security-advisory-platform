@@ -1,0 +1,232 @@
+{
+  "document": {
+    "title": "FGFM Authentication Weakening via CLI Configuration",
+    "category": "Fortinet PSIRT Advisories",
+    "csaf_version": "2.0",
+    "publisher": {
+      "category": "vendor",
+      "contact_details": "https://fortiguard.fortinet.com/faq/psirt-contact",
+      "issuing_authority": "Fortinet PSIRT",
+      "name": "Fortinet PSIRT",
+      "namespace": "https://fortiguard.fortinet.com/psirt"
+    },
+    "tracking": {
+      "id": "FG-IR-26-160",
+      "current_release_date": "2026-08-12T00:00:00",
+      "initial_release_date": "2026-08-12T00:00:00",
+      "revision_history": [
+        {
+          "number": "1",
+          "date": "2026-08-12T00:00:00",
+          "summary": "Initial Publication"
+        }
+      ],
+      "status": "final",
+      "version": "0"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "category": "vendor",
+        "name": "Fortinet PSIRT",
+        "branches": [
+          {
+            "category": "product",
+            "name": "FortiManager",
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "FortiManager/7.6.1",
+                "product": {
+                  "product_id": "FortiManager 7.6.1",
+                  "name": "FortiManager"
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "FortiManager/>=7.4.3|<=7.4.5",
+                "product": {
+                  "product_id": "FortiManager >=7.4.3|<=7.4.5",
+                  "name": "FortiManager"
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "FortiManager/>=7.2.5|<=7.2.9",
+                "product": {
+                  "product_id": "FortiManager >=7.2.5|<=7.2.9",
+                  "name": "FortiManager"
+                }
+              }
+            ]
+          },
+          {
+            "category": "product",
+            "name": "FortiManager Cloud",
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "FortiManager Cloud/7.6.1",
+                "product": {
+                  "product_id": "FortiManager Cloud 7.6.1",
+                  "name": "FortiManager Cloud"
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "FortiManager Cloud/>=7.4.3|<=7.4.5",
+                "product": {
+                  "product_id": "FortiManager Cloud >=7.4.3|<=7.4.5",
+                  "name": "FortiManager Cloud"
+                }
+              },
+              {
+                "category": "product_version_range",
+                "name": "FortiManager Cloud/>=7.2.5|<=7.2.9",
+                "product": {
+                  "product_id": "FortiManager Cloud >=7.2.5|<=7.2.9",
+                  "name": "FortiManager Cloud"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2026-70468",
+      "cwe": {
+        "id": "CWE-288",
+        "name": "Authentication Bypass Using an Alternate Path or Channel"
+      },
+      "title": "FortiManager - HIGH - FG-IR-26-160",
+      "scores": [
+        {
+          "products": [
+            "FortiManager"
+          ],
+          "cvss_v3": {
+            "version": "3.1",
+            "baseScore": 7.3,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "category": "summary",
+          "title": "Summary",
+          "text": "Authentication bypass enabling Fortigates impersonation.\n\n"
+        },
+        {
+          "category": "general",
+          "title": "Workarounds",
+          "text": "N/A"
+        }
+      ],
+      "product_status": {
+        "known_affected": [
+          "FortiManager 7.6.1",
+          "FortiManager >=7.4.3|<=7.4.5",
+          "FortiManager >=7.2.5|<=7.2.9"
+        ],
+        "known_not_affected": [
+          "FortiManager-7.6.2",
+          "FortiManager-7.4.6",
+          "FortiManager-7.2.10"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "Improper access control"
+        }
+      ],
+      "remediations": [
+        {
+          "details": "FortiManager 7.6: Upgrade to 7.6.2 or above\nFortiManager 7.4: Upgrade to 7.4.6 or above\nFortiManager 7.2: Upgrade to 7.2.10 or above",
+          "category": "vendor_fix",
+          "product_ids": [
+            "FortiManager"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-160",
+          "summary": "An Authentication Bypass Using an Alternate Path or Channel [CWE-288] vulnerability in FortiManager and FortiManager Cloud may allow a remote unauthenticated attacker to impersonate any FortiGate managed by the FortiManager with a specific CLI option set via crafted FGFM requests if the attacker has a valid certificate."
+        }
+      ]
+    },
+    {
+      "cve": "CVE-2026-70468",
+      "cwe": {
+        "id": "CWE-288",
+        "name": "Authentication Bypass Using an Alternate Path or Channel"
+      },
+      "title": "FortiManager Cloud - HIGH - FG-IR-26-160",
+      "scores": [
+        {
+          "products": [
+            "FortiManager Cloud"
+          ],
+          "cvss_v3": {
+            "version": "3.1",
+            "baseScore": 7.3,
+            "baseSeverity": "HIGH",
+            "vectorString": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C"
+          }
+        }
+      ],
+      "notes": [
+        {
+          "category": "summary",
+          "title": "Summary",
+          "text": "Authentication bypass enabling Fortigates impersonation.\n\n"
+        },
+        {
+          "category": "general",
+          "title": "Workarounds",
+          "text": "N/A"
+        }
+      ],
+      "product_status": {
+        "known_affected": [
+          "FortiManager Cloud 7.6.1",
+          "FortiManager Cloud >=7.4.3|<=7.4.5",
+          "FortiManager Cloud >=7.2.5|<=7.2.9"
+        ],
+        "known_not_affected": [
+          "FortiManager Cloud-7.6.2",
+          "FortiManager Cloud-7.4.6",
+          "FortiManager Cloud-7.2.10"
+        ]
+      },
+      "threats": [
+        {
+          "category": "impact",
+          "details": "Improper access control"
+        }
+      ],
+      "remediations": [
+        {
+          "details": "FortiManager Cloud 7.6: Upgrade to 7.6.2 or above\nFortiManager Cloud 7.4: Upgrade to 7.4.6 or above\nFortiManager Cloud 7.2: Upgrade to 7.2.10 or above",
+          "category": "vendor_fix",
+          "product_ids": [
+            "FortiManager Cloud"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-160",
+          "summary": "An Authentication Bypass Using an Alternate Path or Channel [CWE-288] vulnerability in FortiManager and FortiManager Cloud may allow a remote unauthenticated attacker to impersonate any FortiGate managed by the FortiManager with a specific CLI option set via crafted FGFM requests if the attacker has a valid certificate."
+        }
+      ]
+    }
+  ]
+}

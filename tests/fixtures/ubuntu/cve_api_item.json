@@ -1,0 +1,141 @@
+{
+ "id": "CVE-2026-47573",
+ "published": "2026-10-02T00:00:00",
+ "updated_at": "2026-10-02T17:26:26.003056+00:00",
+ "description": "\nNVIDIA NVAPI for Windows contains a vulnerability where an attacker could\ncause an out-of-bounds write. A successful exploit of this vulnerability\nmight lead to code execution, denial of service, escalation of privileges,\ninformation disclosure, and data tampering.",
+ "ubuntu_description": "",
+ "notes": [
+  {
+   "author": "mdeslaur",
+   "note": "some binary drivers are no longer support by NVidia, so they\nare marked as ignored here"
+  }
+ ],
+ "codename": null,
+ "priority": "medium",
+ "cvss3": 7.8,
+ "impact": {
+  "baseMetricV3": {
+   "cvssV3": {
+    "version": "3.1",
+    "vectorString": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "attackVector": "LOCAL",
+    "attackComplexity": "LOW",
+    "privilegesRequired": "LOW",
+    "userInteraction": "NONE",
+    "scope": "UNCHANGED",
+    "confidentialityImpact": "HIGH",
+    "integrityImpact": "HIGH",
+    "availabilityImpact": "HIGH",
+    "baseScore": 7.8,
+    "baseSeverity": "HIGH"
+   }
+  }
+ },
+ "status": "active",
+ "mitigation": "",
+ "references": [
+  "https://www.cve.org/CVERecord?id=CVE-2026-47573"
+ ],
+ "bugs": [
+  ""
+ ],
+ "patches": {
+  "nvidia-graphics-drivers-304": [],
+  "nvidia-graphics-drivers-304-updates": [],
+  "nvidia-graphics-drivers-340": [],
+  "nvidia-graphics-drivers-340-updates": [],
+  "nvidia-graphics-drivers-352": [],
+  "nvidia-graphics-drivers-352-updates": [],
+  "nvidia-graphics-drivers-361": [],
+  "nvidia-graphics-drivers-367": [],
+  "nvidia-graphics-drivers-375": [],
+  "nvidia-graphics-drivers-384": [],
+  "nvidia-graphics-drivers-390": [],
+  "nvidia-graphics-drivers-418-server": [],
+  "nvidia-graphics-drivers-430": [],
+  "nvidia-graphics-drivers-435": [],
+  "nvidia-graphics-drivers-440": [],
+  "nvidia-graphics-drivers-440-server": [],
+  "nvidia-graphics-drivers-450": [],
+  "nvidia-graphics-drivers-450-server": [],
+  "nvidia-graphics-drivers-455": [],
+  "nvidia-graphics-drivers-460": [],
+  "nvidia-graphics-drivers-460-server": [],
+  "nvidia-graphics-drivers-470": [],
+  "nvidia-graphics-drivers-470-server": [],
+  "nvidia-graphics-drivers-495": [],
+  "nvidia-graphics-drivers-510": [],
+  "nvidia-graphics-drivers-510-server": [],
+  "nvidia-graphics-drivers-515": [],
+  "nvidia-graphics-drivers-515-server": [],
+  "nvidia-graphics-drivers-520": [],
+  "nvidia-graphics-drivers-525": [],
+  "nvidia-graphics-drivers-525-server": [],
+  "nvidia-graphics-drivers-530": [],
+  "nvidia-graphics-drivers-535": [],
+  "nvidia-graphics-drivers-535-server": [],
+  "nvidia-graphics-drivers-545": [],
+  "nvidia-graphics-drivers-550": [],
+  "nvidia-graphics-drivers-550-server": [],
+  "nvidia-graphics-drivers-560": [],
+  "nvidia-graphics-drivers-565-server": [],
+  "nvidia-graphics-drivers-570": [],
+  "nvidia-graphics-drivers-570-server": [],
+  "nvidia-graphics-drivers-575": [],
+  "nvidia-graphics-drivers-575-server": [],
+  "nvidia-graphics-drivers-580": [],
+  "nvidia-graphics-drivers-580-server": [],
+  "nvidia-graphics-drivers-590": [],
+  "nvidia-graphics-drivers-590-server": [],
+  "nvidia-graphics-drivers-595": [],
+  "nvidia-graphics-drivers-595-server": []
+ },
+ "tags": {},
+ "packages": [
+  {
+   "name": "nvidia-graphics-drivers-304",
+   "source": "https://ubuntu.com/security/cve?package=nvidia-graphics-drivers-304",
+   "ubuntu": "https://packages.ubuntu.com/search?suite=all&section=all&arch=any&searchon=sourcenames&keywords=nvidia-graphics-drivers-304",
+   "debian": "https://tracker.debian.org/pkg/nvidia-graphics-drivers-304",
+   "statuses": [
+    {
+     "release_codename": "xenial",
+     "status": "ignored",
+     "description": "",
+     "component": null,
+     "pocket": "security"
+    },
+    {
+     "release_codename": "jammy",
+     "status": "DNE",
+     "description": "",
+     "component": null,
+     "pocket": "security"
+    },
+    {
+     "release_codename": "noble",
+     "status": "DNE",
+     "description": "",
+     "component": null,
+     "pocket": "security"
+    },
+    {
+     "release_codename": "resolute",
+     "status": "DNE",
+     "description": "",
+     "component": null,
+     "pocket": "security"
+    },
+    {
+     "release_codename": "upstream",
+     "status": "ignored",
+     "description": "",
+     "component": null,
+     "pocket": "security"
+    }
+   ]
+  }
+ ],
+ "notices_ids": [],
+ "notices": []
+}

@@ -1,0 +1,2 @@
+reflex==0.9.11.post1
+reflex-components-sonner==0.9.3

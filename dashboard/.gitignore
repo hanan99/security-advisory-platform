@@ -1,0 +1,13 @@
+__pycache__/
+*.db
+.web
+*.py[cod]
+assets/external/
+.states
+
+# `reflex export` output (build artifacts, not source).
+backend.zip
+frontend.zip
+
+# Output of running Reflex under nohup.
+nohup.out
