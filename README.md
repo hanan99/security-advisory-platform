@@ -70,7 +70,7 @@ flowchart LR
 - Account lockout after repeated failed logins. Session tokens are stored hashed.
 - Client data is encrypted at the field level in the database (encryption key plus a separate
   blind-index key). Audit entries never store client values.
-- Collectors run as a separate throwaway system user with a limited database role, each vendor
+- Collectors run as a dedicated system user with a limited database role, each vendor
   in its own process with a timeout.
 
 ## Repository layout
@@ -133,6 +133,12 @@ access:
 ```bash
 .venv/bin/python tests/test_nvd.py
 ```
+## My role
+
+I designed and built this platform and ran it in production: requirements,
+data model, vendor collectors, workflow, reporting, security, testing,
+deployment and day-to-day operations.
+
 
 ## Documentation
 
